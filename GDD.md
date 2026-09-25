@@ -16,9 +16,25 @@ Estos son los principales estados por los que puede pasar el proyecto:
 
 ## Features y Sistemas
 ### Generación Procedural
+**Descripción General:**
+
 Sistema encargado de generar la ciudad procedural con reglas predefinidas.
-La generación tendrá 
+
+La generación tendrá diferentes elementos propios de una ciudad: calles, edificios, plazas o zonas abiertas como un parque, elementos urbanos (bancos, basuras, árboles, farolas...) y puntos donde estén los ciudadanos.
+
+**Objetivos:**
+
+-Investigar técnicas de generación procedural
+
+-Quitar la necesidad de tener que diseñar manualmente los escenarios.
+
 ### Sistema de Habitantes
+**Descripción General:**
+
+
+
+
+
 
 ### Sistema de Eventos
 
