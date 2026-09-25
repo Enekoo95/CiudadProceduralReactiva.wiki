@@ -31,22 +31,41 @@ La generación tendrá diferentes elementos propios de una ciudad: calles, edifi
 ### Sistema de Habitantes
 **Descripción General:**
 
+Sistema encargado de controlar los habitantes de la ciudad. Cada habitante contará con diferentes estados que son como se comportan a los diferentes acontecimientos.
 
+**Objetivos:**
 
-
-
+Crear habitantes que sean capaces de responder a los acontecimientos con estados de forma coherente y visual.
 
 ### Sistema de Eventos
+**Descripción General:**
 
-### Sistema de Percepción
+Sistema que hace crea los acontecimientos en la ciudad y comunica a los habitantes cercanos que ha habido uno. 
+
+Por ejemplo: Una explosión o una celebración.
+
+**Objetivos:**
+
+Crear eventos que hagan reaccionar a los habitantes. 
 
 ### Shaders y Partículas
+**Descripción General:**
+
+Sistema encargado de representar visualmente los acontecimientos y estados de los habitantes.
+
+Por ejemplo: Cambio visual de un habitante de tranquilo a alerta, efectos de una explosión...
+
+**Objetivos:**
+
+Investigar y aprender a hacer más shaders y VFX.
 
 ## Tutorialización + Accessibilidad
 ### Tutorialización
 Al ser una experiencia experimental el tutorial será sencillo: Como mover la cámara, como generar y eliminar la ciudad, como activar un acontecimiento, que significan los diferentes estados de los habitantes y como observar las reacciones.
 
 ### Accesibilidad
+
+Habrá que tener en cuenta la buena diferenciación de los estados de los habitantes. Controles sencillos con posibilidad de poder pausar reanudar la simulación. Poner también tamaño de letras legibles.
 
 ## Objetivo Usuario
 
