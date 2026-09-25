@@ -69,4 +69,8 @@ Habrá que tener en cuenta la buena diferenciación de los estados de los habita
 
 ## Objetivo Usuario
 
+El objetivo final sería observar como los habitantes de una ciudad reaccionan ante diferentes acontecimientos.
+
+Para ello el jugador podrá: generar una ciudad procedural, explorarla con la cámara, ver como reaccionan los habitantes 
+
 ## Controles
