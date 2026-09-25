@@ -5,16 +5,32 @@ Desarrollar una pequeña ciudad procedural en la que suceda un acontecimiento y 
 ### Generación Procedural
 Crear una pequeña zona de una ciudad con creación procedural: Calles, edificios, cosas de la ciudad como bancos o árboles y los habitantes.
 ### Sistema de Eventos
-
+Crear acontecimientos que pueden pasar dentro de la ciudad. En el momento en el que pase el acontecimiento que los habitantes cercanos lo detecten. 
 ### Comportamientos
+Hacer que los ciudadanos que hay cerca del acontecimiento reaccionen al evento dependiendo de lo que haya pasado y de su cercanía.
+### Shaders y Partículas
+Utilizar shaders y partículas para representar los eventos de la ciudad y los estados de los ciudadanos.
+## Project Flow
+Estos son los principales estados por los que puede pasar el proyecto:
+<img width="960" height="720" alt="Project flow" src="https://github.com/user-attachments/assets/931c76d8-8617-4648-9215-7cd60a1291f3" />
+
+## Features y Sistemas
+### Generación Procedural
+Sistema encargado de generar la ciudad procedural con reglas predefinidas.
+La generación tendrá 
+### Sistema de Habitantes
+
+### Sistema de Eventos
+
+### Sistema de Percepción
 
 ### Shaders y Partículas
 
-## Project Flow
-
-## Features y Sistemas
- 
 ## Tutorialización + Accessibilidad
+### Tutorialización
+Al ser una experiencia experimental el tutorial será sencillo: Como mover la cámara, como generar y eliminar la ciudad, como activar un acontecimiento, que significan los diferentes estados de los habitantes y como observar las reacciones.
+
+### Accesibilidad
 
 ## Objetivo Usuario
 
