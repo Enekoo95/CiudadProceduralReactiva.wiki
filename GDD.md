@@ -74,3 +74,10 @@ El objetivo final sería observar como los habitantes de una ciudad reaccionan a
 Para ello el jugador podrá: generar una ciudad procedural, explorarla con la cámara, ver como reaccionan los habitantes 
 
 ## Controles
+Mover cámara: WASD
+Rotar cámara: Ratón
+Zoom: Rueda del ratón
+Activar evento: Click izquierdo
+Pausar: Esc
+Reiniciar ciudad: R o desde el menú de pausa
+Salir: Desde el menú de pausa
