@@ -19,7 +19,7 @@ Utilizar Material Editor para representar visualmente los estados de los habitan
 
 Utilizar Niagara para desarrollar los efectos visuales y partículas.
 
-Mantener una estructura modular que permita añadir nuevos eventos y comportamientos.
+Mantener una estructura que permita añadir nuevos eventos y comportamientos.
 
 Conseguir una simulación estable con un número controlado de habitantes.
 
